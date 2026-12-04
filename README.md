@@ -56,13 +56,6 @@
 | [**Vision Brew**](https://github.com/Sandeepramasamy05/Vision-brew-website) · [live](https://vision-brew-website-seven.vercel.app) | Responsive business website, deployed on Vercel | TypeScript |
 | [**Portfolio**](https://github.com/Sandeepramasamy05/sandeep-portfolio) | Animated personal portfolio | React · Vite · Framer Motion |
 
-### GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Sandeepramasamy05&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandeepramasamy05&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
 ---
 
 <p align="center"><i>Open to full-stack / software developer opportunities — feel free to reach out.</i></p>
