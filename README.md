@@ -51,10 +51,7 @@
 |---|---|---|
 | [**DocMind**](https://github.com/Sandeepramasamy05/DocMind) | AI document Q&A — chat with PDFs, URLs and text files using a RAG pipeline | JavaScript · LLM · RAG |
 | [**Velaan Maiyam**](https://github.com/Sandeepramasamy05/VELAAN-MAIYAM) | Platform for farmers to discover and apply for government schemes online | React · Node.js · Express · MongoDB |
-| [**Haridrah Stays**](https://github.com/Sandeepramasamy05/HARIDRAH-STAYS-PG) | PG / hostel booking platform | Angular · REST API |
 | [**University Seating Arrangement**](https://github.com/Sandeepramasamy05/UNIVERSITY-SEATING-ARRANGEMENT) | Automatically allocates exam-hall seating for students | PHP · JavaScript · Bootstrap |
-| [**Vision Brew**](https://github.com/Sandeepramasamy05/Vision-brew-website) · [live](https://vision-brew-website-seven.vercel.app) | Responsive business website, deployed on Vercel | TypeScript |
-| [**Portfolio**](https://github.com/Sandeepramasamy05/sandeep-portfolio) | Animated personal portfolio | React · Vite · Framer Motion |
 
 ---
 
